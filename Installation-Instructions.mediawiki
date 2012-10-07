@@ -27,3 +27,7 @@ Or install from source:
 '''Start Sick Beard'''
 * cd Sick-Beard
 * python SickBeard.py
+
+'''Related Stuff''''
+If your torrents have compressed files (rar, zip, etc), you can download my automation scripts:
+https://github.com/junalmeida/automation-scripts
