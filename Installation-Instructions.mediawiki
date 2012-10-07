@@ -17,9 +17,12 @@ Or install from source:
 * git clone ''git://github.com/junalmeida/Sick-Beard.git'' Sick-Beard
 
 '''If not:'''
-* wget --no-check-certificate ''https://github.com/junalmeida/Sick-Beard/tarball/torrentProviders''
-* tar -xzvf midgetspy-Sick-Beard-xxxxxx.tar.gz ''(the xxxxxx part will be different for every download)''
-* mv midgetspy-Sick-Beard-xxxxxx Sick-Beard ''(mv or ren, to rename)''
+* Download the tarball with this command or manually:
+** wget --no-check-certificate https://github.com/junalmeida/Sick-Beard/tarball/torrentProviders
+* Extract the downloaded file ''(the xxxxxx part will be different for every download)'':
+** tar -xzvf midgetspy-Sick-Beard-xxxxxx.tar.gz 
+* Rename the app folder:
+** mv midgetspy-Sick-Beard-xxxxxx Sick-Beard ''(mv or ren)''
 
 '''Start Sick Beard'''
 * cd Sick-Beard
