@@ -29,3 +29,5 @@ Or install from source:
 ==Related Stuff==
 If your torrents have compressed files (rar, zip, etc), you can download my automation scripts:
 https://github.com/junalmeida/automation-scripts
+
+*Its under developments automation scripts on the sick-beard itself.
