@@ -28,6 +28,15 @@ Or install from source:
 
 ==Related Stuff==
 If your torrents have compressed files (rar, zip, etc), you can download my automation scripts:
-https://github.com/junalmeida/automation-scripts
+https://github.com/junalmeida/automation-scripts or use the ones provided on the autoProcessTV folder.
+
+==OpenMediaVault==
+If using [http://openmediavault.org OpenMediaVault], you can download the following automation script to install my version of SickBeard:
+
+<code>wget https://raw.github.com/cptjhmiller/OMV_Installers/master/omv.sh && sh omv.sh</code>
+
+Install SickBeard Torrent branch. 
+Thanks to [https://github.com/cptjhmiller Jamie Miller]
+
 
 *Its under development automation scripts on the sick-beard itself.
