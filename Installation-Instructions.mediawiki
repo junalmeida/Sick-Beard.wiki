@@ -1,5 +1,6 @@
 You need to install python and cheetah only once.
-If you like my work. Please donate at SickBeard main interface donate button.
+
+If you like my work, please donate at SickBeard main interface donate button.
 
 ==Install python 2.7.x==
 To check if it is installed just type "python -V" in a terminal window.
