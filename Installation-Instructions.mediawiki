@@ -15,11 +15,7 @@ Or install from source:
 
 
 ==Get Sick Beard source==
-* Choose your branch:
-** TorrentProviders
-*** Download https://github.com/junalmeida/Sick-Beard/archive/torrentProviders.zip
-** TorrentProviders, 1080p and Subtitles
-*** Download https://github.com/junalmeida/Sick-Beard/archive/torrent_1080_subtitles.zip
+* Download https://github.com/junalmeida/Sick-Beard/archive/torrent_1080_subtitles.zip
 * Extract the downloaded file. You can rename and move the extracted folder.
 
 '''Start Sick Beard'''
@@ -27,16 +23,14 @@ Or install from source:
 * python SickBeard.py
 
 ==Related Stuff==
-If your torrents have compressed files (rar, zip, etc), you can download my automation scripts:
-https://github.com/junalmeida/automation-scripts or use the ones provided on the autoProcessTV folder.
+If your torrents have compressed files (rar, zip, etc), you can use the scripts provided on the autoProcessTV folder.
 
 ==OpenMediaVault==
-If using [http://openmediavault.org OpenMediaVault], you can download the following automation script to install my version of SickBeard:
+If you have [http://openmediavault.org OpenMediaVault], you can download the following automation script to install my version of SickBeard:
 
 <code>wget https://raw.github.com/cptjhmiller/OMV_Installers/master/omv.sh && sh omv.sh</code>
 
 Install SickBeard Torrent branch. 
 Thanks to [https://github.com/cptjhmiller Jamie Miller]
-
 
 *Its under development automation scripts on the sick-beard itself.
