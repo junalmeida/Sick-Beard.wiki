@@ -30,7 +30,7 @@ If your torrents have compressed files (rar, zip, etc), you can use the scripts 
 ==OpenMediaVault==
 If you have [http://openmediavault.org OpenMediaVault], you can download the following automation script to install my version of SickBeard:
 
-<code>wget https://raw.github.com/cptjhmiller/OMV_Installers/master/omv.sh && sh omv.sh</code>
+<code>wget https://raw.github.com/cptjhmiller/OMV_Installers/735ba656d7dbf9781710c173c38b9114986376e6/omvinstalls.sh && sudo bash omvinstalls.sh</code>
 
 Install SickBeard Torrent branch. 
 Thanks to [https://github.com/cptjhmiller Jamie Miller]
