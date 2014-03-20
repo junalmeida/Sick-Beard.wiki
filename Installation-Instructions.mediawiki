@@ -35,4 +35,5 @@ If you have [http://openmediavault.org OpenMediaVault], you can download the fol
 Install SickBeard Torrent branch. 
 Thanks to [https://github.com/cptjhmiller Jamie Miller]
 
-*Its under development automation scripts on the sick-beard itself.
+==Manual setup on old systems==
+Please refer to: https://github.com/junalmeida/Sick-Beard/issues/153#issuecomment-38100627
