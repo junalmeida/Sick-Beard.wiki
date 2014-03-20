@@ -37,5 +37,4 @@ Thanks to [https://github.com/cptjhmiller Jamie Miller]
 
 ==Manual setup on old systems==
 If you have a distribution that ships with python 2.6 or older, please refer to: 
-
-https://github.com/junalmeida/Sick-Beard/issues/153#issuecomment-38100627
+[https://github.com/junalmeida/Sick-Beard/issues/153#issuecomment-38100627 @amitkeret post]
