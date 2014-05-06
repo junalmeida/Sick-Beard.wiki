@@ -2,7 +2,7 @@ In order to start this version of Sick-Beard in a Synology NAS run theses steps:
 
 In Custom Sick-Beard, add 
 ForkURL: https://github.com/junalmeida/Sick-Beard.git
-Branck: torrent_1080_subtitles
+Branch: torrent_1080_subtitles
 
 Access your NAS via ssh and:
 
