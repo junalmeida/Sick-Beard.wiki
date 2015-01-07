@@ -1,10 +1,10 @@
 Here is a short list of cool added features to the main branch of SickBeard. 
 
 ### Torrent Client Integration
-Snatched torrents goes directly to your downloader, so you can decide the path, label, and deal with magner links correctly.
+Snatched torrents goes directly to your downloader, so you can decide the path, label, and deal with magnet links correctly.
 
 ### New Torrent Search Providers
-I’ve added many torrent providers I know as search options, including free public ttackers and private trackers. These are:
+I’ve added many torrent providers I know as search options, including free public trackers and private trackers. These are:
 `SceneAccess, BITHDTV, IPTorrents, TvTorrents, EZRSS, DailyTvTorrents, `
 `TorrentLeech, Kickass, PublicHD, TorrentDay, ThePirateBay, BTN, Torrentz,`
 `FuckLimits, TorrentShack, BTDigg, HDBits.`
