@@ -38,14 +38,6 @@ Force an Update to tell sickbeard the current version.
 ==Related Stuff==
 If your torrents have compressed files (rar, zip, etc), you can use the scripts provided in the autoProcessTV folder.
 
-==OpenMediaVault==
-If you have [http://openmediavault.org OpenMediaVault], you can download the following automation script to install my version of SickBeard:
-
-<code>wget https://raw.github.com/cptjhmiller/OMV_Installers/735ba656d7dbf9781710c173c38b9114986376e6/omvinstalls.sh && sudo bash omvinstalls.sh</code>
-
-Install SickBeard Torrent branch. 
-Thanks to [https://github.com/cptjhmiller Jamie Miller]
-
 ==Manual setup on old systems==
 If you have a distribution that ships with python 2.6 or older, please refer to: 
 [https://github.com/junalmeida/Sick-Beard/issues/153#issuecomment-38100627 @amitkeret post]
