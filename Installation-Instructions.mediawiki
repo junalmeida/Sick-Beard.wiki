@@ -2,6 +2,18 @@ You need to install python and cheetah only once.
 
 If you like my work, please donate at SickBeard main interface donate button.
 
+==Using Docker==
+The easy way to get everything running in a minute: 
+* Install <a href="docker.com">docker</a> via your OS package manager
+* Download https://github.com/junalmeida/Sick-Beard/archive/master.zip
+* Extract the downloaded file. You can rename and move the extracted folder.
+* <code>cd Sick-Beard</code>
+* <code>docker-compose up -d</code>
+* Wait for it to startup then access your browser at <code>localhost:8081</code>.  
+
+See <a href="https://github.com/junalmeida/Sick-Beard/blob/master/docker-compose.yml">docker-compose.yml</a> for path and port customization. 
+
+
 ==Install python 2.7.x==
 To check if it is installed just type "python -V" in a terminal window.
 In the unlikely event it's not already installed you can simply install it with your OSes package manager.
@@ -11,16 +23,16 @@ For Windows and Mac OSX, download here: http://www.python.org/download/
 Use your package manager: ''sudo apt-get install python-setuptools python-cheetah''
 Or install from script:
 * Download https://bitbucket.org/pypa/setuptools/raw/bootstrap/ez_setup.py
-* sudo python ez_setup.py ''(change sudo with Run As Admin on Windows)''
-* sudo easy_install cheetah ''(change sudo with Run As Admin on Windows)''
+* <code>sudo python ez_setup.py</code> ''(change sudo with Run As Admin on Windows)''
+* <code>sudo easy_install cheetah</code> ''(change sudo with Run As Admin on Windows)''
 
 ==Get Sick Beard source==
-* Download https://github.com/junalmeida/Sick-Beard/archive/torrent_1080_subtitles.zip
+* Download https://github.com/junalmeida/Sick-Beard/archive/master.zip
 * Extract the downloaded file. You can rename and move the extracted folder.
 
 '''Start Sick Beard'''
-* cd Sick-Beard*
-* python SickBeard.py
+* <code>cd Sick-Beard</code>
+* <code>python SickBeard.py</code>
 
 Force an Update to tell sickbeard the current version.
 
