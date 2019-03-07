@@ -4,9 +4,8 @@ If you like my work, please donate at SickBeard main interface donate button.
 
 ==Using Docker==
 The easy way to get everything running in a minute: 
-* Install <a href="docker.com">docker</a> via your OS package manager
-* Download https://github.com/junalmeida/Sick-Beard/archive/master.zip
-* Extract the downloaded file. You can rename and move the extracted folder.
+* Install <a href="https://docker.com" target="_blank">docker</a> and <a href="https://git-scm.com/" target="_blank">git</a> via your OS package manager
+* <code>git clone https://github.com/junalmeida/Sick-Beard.git</code>
 * <code>cd Sick-Beard</code>
 * <code>docker-compose up -d</code>
 * Wait for it to startup then access your browser at <code>localhost:8081</code>.  
